@@ -1,0 +1,10 @@
+streamlit
+pandas
+numpy
+requests
+joblib
+folium
+streamlit-folium
+scikit-learn
+xgboost
+lightgbm
